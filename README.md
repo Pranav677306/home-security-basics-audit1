@@ -51,5 +51,5 @@ Possible improvements include exporting a PDF report, adding a date and reviewer
 
 ## Author
 
-[Add your name]  
-[Add your GitHub profile URL]
+[Pranav Patil]  
+[https://github.com/Pranav677306]
