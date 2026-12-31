@@ -1,0 +1,31 @@
+* { box-sizing: border-box; }
+:root { color-scheme: light; font-family: Arial, sans-serif; color: #172033; background: #f3f6fb; }
+body { margin: 0; }
+.hero { padding: 42px max(6vw, 22px); color: white; background: linear-gradient(120deg, #102b50, #176b87); }
+.hero h1 { margin: 8px 0; font-size: clamp(2rem, 5vw, 3rem); }
+.hero p { max-width: 720px; line-height: 1.55; }
+.eyebrow { font-size: .78rem; font-weight: 700; letter-spacing: .12em; }
+main { width: min(980px, 92%); margin: 28px auto; }
+.panel { background: white; border: 1px solid #dce4ef; border-radius: 14px; padding: 24px; margin-bottom: 22px; box-shadow: 0 8px 25px #18365a0b; }
+h2 { margin: 0 0 8px; }
+.panel p { color: #596579; line-height: 1.5; }
+.section-heading { display: flex; justify-content: space-between; gap: 18px; align-items: center; flex-wrap: wrap; }
+.progress-label { font-weight: 700; color: #176b87; }
+.progress-track { height: 9px; background: #e7edf4; border-radius: 99px; overflow: hidden; margin: 18px 0; }
+#progress-bar { height: 100%; width: 0; background: #16845b; transition: width .2s ease; }
+.checklist { display: grid; gap: 10px; }
+.check-item { display: flex; gap: 12px; align-items: flex-start; padding: 13px; border: 1px solid #e1e7ef; border-radius: 9px; }
+.check-item input { margin-top: 3px; accent-color: #16845b; }
+.check-item strong { display: block; margin-bottom: 4px; }
+.check-item small { color: #657187; line-height: 1.4; }
+.actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 20px; }
+button { border: 0; border-radius: 8px; padding: 11px 15px; background: #155f83; color: white; font-weight: 700; cursor: pointer; }
+button:hover { filter: brightness(.94); }
+button.secondary { background: #e9eef5; color: #24344c; }
+.notice { font-size: .88rem; border-left: 3px solid #d49a24; padding-left: 12px; }
+.action-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 12px 0; border-bottom: 1px solid #e8edf3; }
+.action-row label { font-weight: 700; }
+.action-row input { width: 100%; padding: 9px; border: 1px solid #cbd5e1; border-radius: 7px; }
+.action-row small { grid-column: 1 / -1; color: #657187; }
+footer { text-align: center; color: #657187; padding: 20px; font-size: .9rem; }
+@media (max-width: 620px) { .panel { padding: 17px; } .action-row { grid-template-columns: 1fr; } }

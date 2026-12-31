@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home Security Basics Audit</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <p class="eyebrow">WEEK 1 • CYBERSECURITY PROJECT</p>
+    <h1>Home Security Basics Audit</h1>
+    <p>A simple, permission-based checklist for reviewing home Wi-Fi and personal devices.</p>
+  </header>
+  <main>
+    <section class="panel">
+      <div class="section-heading">
+        <div><h2>Security checklist</h2><p>Mark each item after checking it with the device owner's permission.</p></div>
+        <span id="progress-label" class="progress-label">0 of 12 checked</span>
+      </div>
+      <div class="progress-track"><div id="progress-bar"></div></div>
+      <div id="checklist" class="checklist" aria-live="polite"></div>
+      <div class="actions">
+        <button id="reset-button" class="secondary" type="button">Reset checklist</button>
+        <button id="download-button" type="button">Download audit summary</button>
+      </div>
+      <p class="notice">Privacy: this tool runs in your browser. Do not enter passwords, account numbers, or other secrets.</p>
+    </section>
+    <section class="panel">
+      <h2>Five-issue action log</h2>
+      <p>Record verified issues and fixes. Do not claim an issue was found or fixed unless you checked it.</p>
+      <div id="action-log" class="action-log"></div>
+    </section>
+  </main>
+  <footer>Educational project • No network scanning or password collection</footer>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
