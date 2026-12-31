@@ -7,8 +7,8 @@ def build_report(auditor, device_types, findings):
     """Return a Markdown report; findings must be verified by the auditor."""
     lines = [
         "# Home Security Basics Audit Report",
-        f"**Auditor:** {auditor}",
-        f"**Date:** {date.today().isoformat()}",
+        f"**Auditor:** [Pranav Patil],
+        f"**Date:**[31/12/2026],
         f"**Devices reviewed:** {', '.join(device_types)}",
         "",
         "## Verified findings and corrective actions",
